@@ -151,3 +151,41 @@ body {
   vertical-align: middle;
   padding: 0.75rem 1rem;
 }
+
+/* ============================================================
+   FORMULARIO DE CONTACTO
+============================================================ */
+.form-control:focus {
+  border-color: var(--cafe-light);
+  box-shadow: 0 0 0 0.2rem rgba(200,135,74,0.25);
+}
+ 
+/* ============================================================
+   FOOTER
+============================================================ */
+.footer-cafe {
+  background-color: var(--cafe-dark);
+}
+ 
+.footer-cafe a:hover {
+  color: var(--cafe-light) !important;
+  text-decoration: none;
+}
+ 
+/* ============================================================
+   RESPONSIVO - ajustes para móvil
+============================================================ */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 70vh;
+  }
+ 
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+ 
+  .product-icon-wrap {
+    height: 120px;
+  }
+}
+ 
