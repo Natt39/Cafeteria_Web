@@ -1,6 +1,109 @@
 /* Copilot: agrega estilos personalizados para una cafetería moderna */
-
-
-
-
-
+ 
+/* ============================================================
+   VARIABLES Y COLORES GLOBALES
+============================================================ */
+:root {
+  --cafe-dark:   #3B1F0A;
+  --cafe-medium: #6F3E1E;
+  --cafe-light:  #C8874A;
+  --crema:       #F7F1E8;
+  --text-dark:   #2C1A0E;
+}
+ 
+/* ============================================================
+   ESTILOS BASE
+============================================================ */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  padding-top: 70px; /* compensa la navbar fija */
+}
+ 
+/* ============================================================
+   NAVBAR
+============================================================ */
+.bg-cafe {
+  background-color: var(--cafe-dark) !important;
+}
+ 
+.navbar-brand {
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+ 
+.navbar .nav-link {
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  transition: color 0.2s;
+}
+ 
+.navbar .nav-link:hover {
+  color: var(--cafe-light) !important;
+}
+/* ============================================================
+   SECCIÓN HERO (PRINCIPAL)
+============================================================ */
+.hero-section {
+  min-height: 90vh;
+  background: linear-gradient(
+    rgba(30, 10, 0, 0.65),
+    rgba(30, 10, 0, 0.65)
+  ),
+  url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600&q=80') center/cover no-repeat;
+}
+ 
+.hero-section h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  letter-spacing: 1px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+ 
+/* ============================================================
+   BOTONES PERSONALIZADOS
+============================================================ */
+.btn-cafe-primary {
+  background-color: var(--cafe-light);
+  border-color: var(--cafe-light);
+  color: #fff;
+  font-weight: 600;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.15s;
+}
+ 
+.btn-cafe-primary:hover,
+.btn-cafe-primary:focus {
+  background-color: var(--cafe-medium);
+  border-color: var(--cafe-medium);
+  color: #fff;
+  transform: translateY(-1px);
+}
+ 
+/* ============================================================
+   FONDO CREMA
+============================================================ */
+.bg-crema {
+  background-color: var(--crema);
+}
+ 
+/* ============================================================
+   TÍTULOS DE SECCIÓN
+============================================================ */
+.section-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--cafe-dark);
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+ 
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--cafe-light);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
