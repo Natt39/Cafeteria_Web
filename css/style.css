@@ -107,3 +107,47 @@ body {
   margin: 8px auto 0;
   border-radius: 2px;
 }
+
+/* ============================================================
+   TARJETAS DE PRODUCTOS
+============================================================ */
+.product-card {
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+ 
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(59,31,10,0.15) !important;
+}
+ 
+.product-icon-wrap {
+  height: 160px;
+  background-color: #EFE3D0;
+}
+ 
+.bg-latte    { background-color: #F0D9BC !important; }
+.bg-croissant { background-color: #F5E6CA !important; }
+ 
+.product-emoji {
+  font-size: 4rem;
+}
+ 
+.text-cafe-dark {
+  color: var(--cafe-medium);
+}
+ 
+/* ============================================================
+   TABLA DE HORARIO
+============================================================ */
+.table-cafe thead {
+  background-color: var(--cafe-dark);
+  color: #fff;
+}
+ 
+.horario-table td,
+.horario-table th {
+  vertical-align: middle;
+  padding: 0.75rem 1rem;
+}
